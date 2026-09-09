@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="苔·迹（Mossmark）版本更新日志——了解每个版本的新功能与改进。">
+<meta name="theme-color" content="#5f7f66">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="css/style.css">
+<title>更新日志 · 苔·迹 Mossmark</title>
+</head>
+<body>
+
+<header class="site-nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html">
+      <img class="brand-logo" src="图标.jpg" alt="苔·迹">
+      <span class="brand-name">苔·迹</span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html#features">功能</a>
+      <a href="download.html">下载</a>
+      <a href="changelog.html">更新日志</a>
+      <a href="faq.html">FAQ</a>
+      <a class="is-cta" href="download.html">下载 APK</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="container page-head">
+    <h1>更新日志</h1>
+    <p>新版本发布后，App 内「我的 → 检查更新」或回到下载页重新安装均可。</p>
+  </section>
+
+  <section class="container section">
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <h2>苔·迹 3.1.3.7</h2>
+        <p class="timeline-code">versionCode 3137 · 2026-09-06</p>
+        <ul>
+          <li>新增侧边返回手势</li>
+          <li>增加二级页面</li>
+        </ul>
+      </div>
+
+      <div class="timeline-item">
+        <h2>苔·迹 3.1.3.5</h2>
+        <p class="timeline-code">versionCode 3135 · 首个公开版本</p>
+        <ul>
+          <li>任务页：两侧黑条快捷操作，日 / 月 / 年时间进度一目了然，临近截止自动标红</li>
+          <li>规划与开始：计划分步执行、目标设定起止时间，专注计时逐步完成获得经验</li>
+          <li>随笔：写下每天的故事，记录成长足迹</li>
+          <li>财务：记账、储蓄与预算控制，养成财商</li>
+          <li>我的：成长值升级、徽章解锁、属性与坚持图谱</li>
+          <li>明暗双主题，跟随系统自动切换</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">苔·迹 Mossmark<br><span class="footer-muted">一个能看到自己变化的系统面板应用</span></div>
+      <nav class="footer-links">
+        <a href="download.html">下载</a>
+        <a href="changelog.html">更新日志</a>
+        <a href="faq.html">常见问题</a>
+      </nav>
+      <div class="footer-contact">联系邮箱：<a href="mailto:Mossmark@163.com">Mossmark@163.com</a></div>
+    </div>
+    <div class="footer-legal">© 2026 Camellia · 苔·迹 Mossmark · <span>备案号占位（备案后替换）</span></div>
+  </div>
+</footer>
+
+</body>
+</html>

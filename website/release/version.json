@@ -1,0 +1,12 @@
+{
+  "versionCode": 102,
+  "version": "苔·迹 v1.0.2",
+  "features": [
+    "新增侧边返回手势",
+    "增加二级页面"
+  ],
+  "wgtUrl": "https://gitee.com/mossmark/mossmark-downloader/raw/master/v1.0.2.wgt",
+  "date": "2026-09-06",
+  "apkUrl": "",
+  "apkSizeMB": ""
+}
