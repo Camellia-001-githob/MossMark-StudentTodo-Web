@@ -1,12 +1,12 @@
 {
-    "versionCode":  200,
-    "version":  "苔·迹 v2.0.0",
-    "features":  [
-                     "更新架构加快反应速度减轻文件占用",
-                     "更新UI设计"
-                 ],
-    "wgtUrl":  "https://gitee.com/mossmark/mossmark-downloader/raw/master/v1.0.2.wgt",
-    "date":  "2026-11-2",
-    "apkUrl":  "release/taiji-2.0.0.apk",
-    "apkSizeMB":  ""
+  "versionCode": 200,
+  "version": "苔·迹 v2.0.0",
+  "features": [
+    "更新架构加快反应速度减轻文件占用",
+    "更新UI设计"
+  ],
+  "wgtUrl": "https://gitee.com/mossmark/mossmark-downloader/raw/master/v1.0.2.wgt",
+  "date": "2026-11-2",
+  "apkUrl": "https://github.com/Camellia-001-githob/Mossmark-Downloader/releases/tag/v2.0.0",
+  "apkSizeMB": ""
 }
