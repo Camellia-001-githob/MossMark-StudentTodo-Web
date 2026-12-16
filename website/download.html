@@ -42,7 +42,7 @@
       <p class="download-meta">
         <span id="dl-date">—</span> · <span id="dl-size">文件大小以实际为准</span> · Android 8.0+
       </p>
-      <a class="btn btn-primary btn-lg" href="release/taiji-2.0.0.apk" download>
+      <a class="btn btn-primary btn-lg" href="https://github.com/Camellia-001-githob/Mossmark-Downloader/releases/tag/v2.0.0" target="_blank">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v10"/><path d="M8 11l4 4 4-4"/><path d="M5 19h14"/></svg>
         下载最新版 APK
       </a>
@@ -114,7 +114,7 @@
   var fallback = {
     version: '苔·迹 v2.0.0',
     date: '',
-    apkUrl: 'release/taiji-2.0.0.apk',
+    apkUrl: 'https://github.com/Camellia-001-githob/Mossmark-Downloader/releases/tag/v2.0.0',
     apkSizeMB: ''
   };
   fetch('release/version.json?v=' + Date.now())
@@ -125,8 +125,8 @@
       if (v && info.version) v.textContent = info.version;
       if (d) d.textContent = info.date || '—';
       var url = info.apkUrl || fallback.apkUrl;
-      var links = document.querySelectorAll('a[download]');
-      for (var i = 0; i < links.length; i++) links[i].setAttribute('href', url);
+      var links = document.querySelectorAll('.download-card a.btn-primary');
+      for (var i = 0; i < links.length; i++) { links[i].setAttribute('href', url); links[i].setAttribute('target', '_blank'); links[i].removeAttribute('download'); }
       var s = document.getElementById('dl-size');
       if (s) s.textContent = info.apkSizeMB ? '约 ' + info.apkSizeMB + ' MB' : '文件大小以实际为准';
     })
