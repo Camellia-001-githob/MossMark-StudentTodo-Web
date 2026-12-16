@@ -38,11 +38,11 @@
   <!-- 下载卡片 -->
   <section class="container section">
     <div class="download-card">
-      <p class="download-version" id="dl-version">苔·迹 3.1.3.5</p>
+      <p class="download-version" id="dl-version">苔·迹 v2.0.0</p>
       <p class="download-meta">
         <span id="dl-date">—</span> · <span id="dl-size">文件大小以实际为准</span> · Android 8.0+
       </p>
-      <a class="btn btn-primary btn-lg" href="release/taiji-1.0.5.apk" download>
+      <a class="btn btn-primary btn-lg" href="release/taiji-2.0.0.apk" download>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v10"/><path d="M8 11l4 4 4-4"/><path d="M5 19h14"/></svg>
         下载最新版 APK
       </a>
@@ -112,9 +112,9 @@
 // 读取 release/version.json 动态刷新版本信息与下载链接（与 App「检查更新」共用同一数据源）
 (function () {
   var fallback = {
-    version: '苔·迹 3.1.3.5',
+    version: '苔·迹 v2.0.0',
     date: '',
-    apkUrl: 'release/Mossmark.apk',
+    apkUrl: 'release/taiji-2.0.0.apk',
     apkSizeMB: ''
   };
   fetch('release/version.json?v=' + Date.now())
